@@ -71,7 +71,7 @@ Arsitektur **Hybrid Retrieval** diterapkan pada tujuh variabel lowongan terbobot
 ├── RM_1_dan_2.ipynb                                                 # Pemodelan Apriori (RM 1 & RM 2)
 ├── RM3_AKHIRR.ipynb                                               # Sistem rekomendasi posisi (RM 3)
 ├── RM 4.ipynb                                                     # Chatbot pencarian lowongan (RM 4)
-├── Laporan Project UAS DATA MINING_Analisis Loker IT finally.pdf  # Dokumen laporan akhir
+├── Laporan Analisis Data Loker Berbasis Data Mining dan NLP.pdf  # Dokumen laporan akhir
 └── README.md                                                      # Dokumentasi utama repositori
 ```
 
@@ -95,7 +95,7 @@ Arsitektur **Hybrid Retrieval** diterapkan pada tujuh variabel lowongan terbobot
 
 ---
 
-## Tim Penyusun (Kelompok 4)
+## Tim Penyusun (Kelompok 8)
 
 **Program Studi S-1 Statistika, FMIPA, Universitas Riau**  
 **Dosen Pengampu:** Chairun Nas, S.Kom., M.Kom
