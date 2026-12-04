@@ -68,7 +68,7 @@ Arsitektur **Hybrid Retrieval** diterapkan pada tujuh variabel lowongan terbobot
 
 ```text
 ├── PAKE DATA INI.xlsx                                             # Dataset bersih (860 lowongan valid)
-├── RM_1_&_2.ipynb                                                 # Pemodelan Apriori (RM 1 & RM 2)
+├── RM_1_dan_2.ipynb                                                 # Pemodelan Apriori (RM 1 & RM 2)
 ├── RM3_AKHIRR.ipynb                                               # Sistem rekomendasi posisi (RM 3)
 ├── RM 4.ipynb                                                     # Chatbot pencarian lowongan (RM 4)
 ├── Laporan Project UAS DATA MINING_Analisis Loker IT finally.pdf  # Dokumen laporan akhir
